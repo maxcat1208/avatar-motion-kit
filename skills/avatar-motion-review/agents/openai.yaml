@@ -1,0 +1,4 @@
+interface:
+  display_name: "Avatar Motion Review"
+  short_description: "Inspect avatar likeness, cloth contact and gait continuity"
+  default_prompt: "Use $avatar-motion-review to review my stylized 3D character in motion and verify the fixes."
